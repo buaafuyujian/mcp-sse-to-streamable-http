@@ -1,0 +1,14 @@
+services:
+  mcp-sse-to-streamable-http:
+    image: mcp-sse-to-streamable-http:1.0.0
+    container_name: mcp-sse-to-streamable-http
+    restart: unless-stopped
+    environment:
+      PORT: "${PORT:-3001}"
+      HOST: "${HOST:-0.0.0.0}"
+      UPSTREAM_SSE_URL: "${UPSTREAM_SSE_URL:?UPSTREAM_SSE_URL is required}"
+      UPSTREAM_HEADERS_JSON: "${UPSTREAM_HEADERS_JSON:-}"
+      RECONNECT_INTERVAL: "${RECONNECT_INTERVAL:-5000}"
+      LOG_LEVEL: "${LOG_LEVEL:-info}"
+    ports:
+      - "3001:3001"

@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.*
+.npm-cache
+.docker-config
+test
+.git
+.gitignore
+*.log
+coverage
