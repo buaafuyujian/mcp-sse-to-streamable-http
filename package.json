@@ -23,7 +23,7 @@
     "undici": "7.16.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@types/node": "24.10.1",
     "tsx": "4.20.6",
     "typescript": "5.9.3"
